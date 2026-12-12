@@ -1433,6 +1433,72 @@ input[type=checkbox]{accent-color:var(--ac);width:17px;height:17px;flex:none}
 .ico .f{fill:currentColor;stroke:none}
 .mbox{padding-top:44px}
 
+/* sections réseau (dashboard) */
+.nsec{padding:22px}
+.nhead{gap:14px;margin-bottom:16px}
+.nhead .idx{text-align:center;background:color-mix(in srgb,var(--ac) 12%,transparent);border-radius:14px;padding:8px 16px}
+.nhead .idx small{display:block;font-size:.66rem;color:var(--mu);font-weight:600}
+.nhead .idx b{font-size:1.6rem;font-weight:800;color:var(--ac);line-height:1.1}
+.recap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.recap>div{background:color-mix(in srgb,var(--bd) 45%,transparent);border-radius:12px;padding:12px 14px}
+.recap small{display:block;font-size:.7rem;color:var(--mu);font-weight:600}
+.recap b{font-size:1.3rem;font-weight:800}
+.recap em{font-style:normal;font-size:.72rem;color:var(--ac);font-weight:700;margin-left:6px}
+.spk{margin:14px 0 4px}
+.vh{font-size:1rem;font-weight:800;margin-top:18px}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
+.vc{border:1px solid var(--bd);border-radius:14px;overflow:hidden;background:var(--sf);display:flex;flex-direction:column;transition:transform .25s,border-color .25s}
+.vc:hover{transform:translateY(-3px);border-color:var(--ac)}
+.thumb2{position:relative;aspect-ratio:4/5;background:linear-gradient(150deg,var(--a),var(--b));display:flex;align-items:center;justify-content:center}
+.thumb2 .em{font-size:2.6rem;filter:drop-shadow(0 4px 8px rgba(0,0,0,.3))}
+.thumb2::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.5));pointer-events:none}
+.thumb2 .rkb{position:absolute;top:8px;left:8px;z-index:1;background:var(--ac);color:var(--on);width:24px;height:24px;border-radius:50%;font-size:.76rem;font-weight:800;display:flex;align-items:center;justify-content:center}
+.thumb2 .vnet{position:absolute;top:6px;right:6px;z-index:1}
+.thumb2 .kd{position:absolute;left:8px;bottom:7px;z-index:1;color:#fff;font-size:.66rem;font-weight:700}
+.vc .vb{padding:10px 12px 12px;display:flex;flex-direction:column;gap:6px;flex:1}
+.vc .tt{font-size:.84rem;font-weight:700;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.2em}
+.vc .vk{font-size:.7rem;color:var(--mu)}
+.vc .vs{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:.72rem;font-weight:600}
+.vc .algo{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center;font-size:.68rem;color:var(--mu);margin-top:auto}
+.vc .algo b{color:var(--ac);font-size:.9rem}
+@media(max-width:700px){.recap{grid-template-columns:repeat(2,minmax(0,1fr))}.vgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.nsec{padding:16px}}
+
+/* page publique */
+.pubwrap{min-height:100vh;background:radial-gradient(60% 40% at 50% 0,var(--gl),transparent 70%),var(--bg)}
+.pubbar{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:8px;padding:10px 16px;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--bd)}
+.pub{max-width:760px;margin:0 auto;padding:0 16px 50px}
+.pubhero{text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px;padding-top:34px;position:relative}
+.pubhero .av2{border:4px solid var(--bg);box-shadow:var(--sh)}
+.pubhero h1{font-size:1.7rem;font-weight:800;letter-spacing:-.02em;margin:4px 0 0}
+.pubhero .bio{max-width:460px;font-size:.92rem;color:var(--mu);margin:2px 0 6px}
+.pstats{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;margin:20px 0 14px;padding:16px 8px}
+.pstats b{display:block;font-size:1.25rem;font-weight:800}
+.pstats small{font-size:.7rem;color:var(--mu)}
+.plinks{display:flex;flex-direction:column;gap:10px}
+.linkbtn{display:flex;align-items:center;gap:12px;width:100%;padding:12px 16px;border-radius:16px;border:1px solid var(--bd);background:var(--sf);color:var(--tx);cursor:pointer;text-align:left;font:inherit;transition:transform .2s,border-color .2s}
+.linkbtn:hover{transform:translateY(-2px);border-color:var(--ac)}
+.linkbtn .lf{text-align:right}
+.tabs{gap:8px}
+@media(max-width:560px){.pstats{grid-template-columns:repeat(2,1fr);gap:12px 0}}
+
+/* mobile */
+@media(max-width:600px){
+  .rolesel{max-width:128px;font-size:.74rem;padding:8px 24px 8px 8px}
+  .topbar,.pubbar{gap:6px}
+  .topbar .badge{display:none}
+  .topbar select[data-staff]{max-width:112px;font-size:.76rem}
+  .authtop{padding:10px 12px}
+  .pgh h1{font-size:1.35rem}
+  .content{padding:14px 12px}
+  .profhead .av2{width:64px!important;height:64px!important}
+  .tbl th,.tbl td{padding:10px 8px}
+  .mbox{padding:18px}
+}
+
+.fbtn,.mob-only{display:none}
+@media(max-width:900px){.fbtn{display:inline-flex}.fwrap{display:none}.fwrap.open{display:block}}
+@media(max-width:600px){.mob-only{display:block}.desk-only{display:none}}
+
 </style>
   </head>
   <body>
@@ -2151,7 +2217,7 @@ fr: {
   hello: "Bonjour {x} 👋", your_space: "Voici ton espace créateur.", add2: "Ajoute un deuxième réseau (ou, bientôt, ton numéro WhatsApp) pour ne jamais perdre l'accès à ton compte.",
   creator_score: "Creator Score", global_score: "Score global", of1000: "/1000", reliability: "Fiabilité des données", all_verified: "Données vérifiées", some_declared: "Partiellement déclarées",
   tot_fol: "Abonnés (tous réseaux)", avg_er: "Engagement moyen", med_views: "Vues médianes", best_vid: "Meilleure vidéo",
-  see_as_brand: "Voir mon profil côté marques", my_networks: "Mes réseaux", my_networks_sub: "Statistiques lues directement chez le réseau, en lecture seule. Calculées sur les 20 dernières publications.",
+  see_as_brand: "Voir ma page publique", my_networks: "Mes réseaux", my_networks_sub: "Statistiques lues directement chez le réseau, en lecture seule. Calculées sur les 20 dernières publications.",
   connected_on: "Connecté le {x}", declared_on: "Déclaré le {x}", followers: "Abonnés", engagement: "Engagement", views_med: "Vues médianes", inter_med: "Interactions médianes",
   er_views: "sur les vues", er_fol: "par abonné", last30: "30 derniers jours", top5: "Top 5 des vidéos", likes: "likes", comments: "commentaires", shares: "partages", saves: "enregistrements", views: "vues",
   net_index: "Indice du réseau", declared_msg: "Chiffres déclarés, non vérifiés. Connecte ce réseau pour afficher tes statistiques et tes meilleures vidéos.",
@@ -2191,6 +2257,8 @@ fr: {
   ev_created: "a créé son compte", ev_net: "a connecté {x}", ev_terms: "a accepté les conditions", ev_login: "s'est connecté", ev_susp: "a été suspendu", ev_adult: "a confirmé avoir 18 ans ou plus",
   sec_1: "Plusieurs échecs de connexion consécutifs", sec_2: "Jeton d'invitation expiré utilisé", sec_3: "Limite de requêtes dépassée (API)",
   legal_demo: "Page non incluse dans la démo.", demo_note: "Démo interactive : données fictives, aucun envoi réel.",
+  top_algo: "Top vidéos selon l'algorithme Linkaro", top_algo_hint: "Classées par score Linkaro (engagement, portée et qualité des interactions), pas seulement par nombre de vues.", algo_score: "Score Linkaro", tab_all: "Tout", bio: "{n} · {c} · Ouvert aux collaborations", pub_data: "Données Linkaro", pub_content: "Vidéos et publications", back: "Retour",
+  filters: "Filtres",
   home_ok: "Retour à la vitrine"
 },
 en: {
@@ -2215,7 +2283,7 @@ en: {
   hello: "Hello {x} 👋", your_space: "This is your creator space.", add2: "Add a second network (or, soon, your WhatsApp number) so you never lose access to your account.",
   creator_score: "Creator Score", global_score: "Overall score", of1000: "/1000", reliability: "Data reliability", all_verified: "Verified data", some_declared: "Partly declared",
   tot_fol: "Followers (all networks)", avg_er: "Avg. engagement", med_views: "Median views", best_vid: "Best video",
-  see_as_brand: "See my profile as brands do", my_networks: "My networks", my_networks_sub: "Statistics read directly from each network, read-only. Computed on the last 20 posts.",
+  see_as_brand: "View my public page", my_networks: "My networks", my_networks_sub: "Statistics read directly from each network, read-only. Computed on the last 20 posts.",
   connected_on: "Connected on {x}", declared_on: "Declared on {x}", followers: "Followers", engagement: "Engagement", views_med: "Median views", inter_med: "Median interactions",
   er_views: "per view", er_fol: "per follower", last30: "Last 30 days", top5: "Top 5 videos", likes: "likes", comments: "comments", shares: "shares", saves: "saves", views: "views",
   net_index: "Network index", declared_msg: "Declared figures, not verified. Connect this network to show your statistics and best videos.",
@@ -2253,6 +2321,8 @@ en: {
   ev_created: "created their account", ev_net: "connected {x}", ev_terms: "accepted the terms", ev_login: "signed in", ev_susp: "was suspended", ev_adult: "confirmed being 18 or older",
   sec_1: "Several consecutive sign-in failures", sec_2: "Expired invitation token used", sec_3: "Rate limit exceeded (API)",
   legal_demo: "Page not included in the demo.", demo_note: "Interactive demo: fictional data, nothing is really sent.",
+  top_algo: "Top videos by the Linkaro algorithm", top_algo_hint: "Ranked by Linkaro score (engagement, reach and interaction quality), not just view count.", algo_score: "Linkaro score", tab_all: "All", bio: "{n} · {c} · Open to collaborations", pub_data: "Linkaro data", pub_content: "Videos and posts", back: "Back",
+  filters: "Filters",
   home_ok: "Back to the landing page"
 }};
 APP.t = function (k, v) {
@@ -2363,18 +2433,23 @@ function mkVideos(niche, p, med, r, count, nid) {
   for (var i = 0; i < count; i++) {
     var k; do { k = Math.floor(r() * pool.length); } while (used[k] && Object.keys(used).length < pool.length);
     used[k] = 1;
-    var mult = [4.2, 3.1, 2.4, 1.9, 1.5][i] * (0.85 + r() * 0.3);
+    var mult = [3.6, 2.9, 2.4, 1.9, 1.5, 1.2][i % 6] * (0.65 + r() * 0.7);
     var views = Math.round(med * mult);
-    var er = (p === "tiktok" ? 0.04 + r() * 0.08 : 0.03 + r() * 0.06);
+    var er = (p === "tiktok" ? 0.035 + r() * 0.09 : 0.025 + r() * 0.07);
     var inter = Math.round(views * er);
-    var gi = Math.floor(r() * GRAD.length);
+    var cS = 0.02 + r() * 0.06, sS = 0.03 + r() * 0.09, eS = 0.02 + r() * 0.06;
+    var likes = Math.round(inter * (1 - cS - sS - eS)), comments = Math.round(inter * cS), shares = Math.round(inter * sS), saves = Math.round(inter * eS);
+    var qr = (likes + 3 * comments + 4 * shares + 3 * saves) / Math.max(1, inter);
+    var sc = 0.45 * clamp(50 + 50 * Math.log(er / 0.06) / Math.LN2 / 1.5, 0, 100) + 0.3 * clamp(50 + 25 * Math.log(views / med) / Math.LN2, 0, 100) + 0.25 * clamp(50 + 50 * Math.log(qr / 1.4) / Math.LN2, 0, 100);
+    var kind = p === "tiktok" ? "video" : p === "instagram" ? ["reel", "post", "carousel"][Math.floor(r() * 3)] : p === "youtube" ? (r() < 0.3 ? "short" : "video") : (r() < 0.5 ? "post" : "video");
+    var gi = Math.floor(r() * GRAD.length), isV = kind === "video" || kind === "reel" || kind === "short";
     out.push({
-      title: pool[k], views: views, likes: Math.round(inter * 0.84), comments: Math.round(inter * 0.05), shares: Math.round(inter * 0.07), saves: Math.round(inter * 0.04),
-      er: er, days: 3 + Math.floor(r() * 50) + i * 4, dur: p === "youtube" ? (6 + Math.floor(r() * 9)) + ":" + ("0" + Math.floor(r() * 60)).slice(-2) : "0:" + ("0" + (12 + Math.floor(r() * 48))).slice(-2),
+      p: p, kind: kind, title: pool[k], views: views, likes: likes, comments: comments, shares: shares, saves: saves, er: er, score: Math.round(sc),
+      days: 3 + Math.floor(r() * 50) + i * 3, dur: !isV ? null : p === "youtube" && kind === "video" ? (6 + Math.floor(r() * 9)) + ":" + ("0" + Math.floor(r() * 60)).slice(-2) : "0:" + ("0" + (12 + Math.floor(r() * 48))).slice(-2),
       g: GRAD[gi], emoji: EMO[niche]
     });
   }
-  return out;
+  return out.sort(function (a, b) { return b.score - a.score; });
 }
 function mkNetwork(p, opts, r, niche) {
   var F = opts.F;
@@ -2401,7 +2476,7 @@ function mkNetwork(p, opts, r, niche) {
   for (var i = 0; i < 30; i++) { v *= 1 + tr + (r() - 0.45) * 0.006; g.push(v); }
   var sc = F / g[29]; g = g.map(function (x) { return x * sc; });
   n.growth = g; n.delta = g[29] / g[0] - 1;
-  n.videos = mkVideos(niche, p, views, r, 5);
+  n.videos = mkVideos(niche, p, views, r, 6);
   return n;
 }
 APP.rescore = function (c) {
@@ -2617,21 +2692,20 @@ function creatorNav(active) {
 function creatorFoot(me) {
   return '<button class="nv off" disabled>' + ic("settings") + "<span>" + t("nav_settings") + '</span><span class="tag">' + t("soon") + '</span></button><button class="userbtn" data-act="signout">' + A.avatar(me.av, 32) + '<span class="sp ell b sm">' + esc(me.name) + "</span>" + ic("logout") + "</button>";
 }
-function videoList(n, max) {
-  return n.videos.slice(0, max || 5).map(function (v, i) {
-    return '<div class="vid"><div class="thumb" style="--a:' + v.g[0] + ";--b:" + v.g[1] + '">' + v.emoji + "<u>" + v.dur + '</u></div><div style="min-width:0"><div class="tt"><span class="rank">' + (i + 1) + "</span>" + esc(A.videoTitle(v)) + '</div><div class="vk">' + (window.L === "en" ? v.days + " days ago" : "il y a " + v.days + " j") + " · ER " + A.pct(v.er) + '</div></div><div class="nums"><b>' + fmt(v.views) + "</b> " + t("views") + "<br>" + fmt(v.likes) + " ♥ · " + fmt(v.comments) + " 💬 · " + fmt(v.shares) + " ↗</div></div>";
-  }).join("");
+var KIND = { video: ["Vidéo", "Video"], reel: ["Reel", "Reel"], post: ["Post", "Post"], carousel: ["Carrousel", "Carousel"], short: ["Short", "Short"] };
+function vcard(v, i, showNet) {
+  var L = window.L === "en" ? 1 : 0;
+  return '<article class="vc"><div class="thumb2" style="--a:' + v.g[0] + ";--b:" + v.g[1] + '"><span class="em">' + v.emoji + '</span><span class="rkb">' + (i + 1) + "</span>" + (showNet ? '<span class="vnet">' + A.logo(v.p, 24) + "</span>" : "") + '<span class="kd">' + KIND[v.kind][L] + (v.dur ? " · " + v.dur : "") + '</span></div><div class="vb"><div class="tt">' + esc(A.videoTitle(v)) + '</div><div class="vk">' + (L ? v.days + " days ago" : "il y a " + v.days + " j") + " · ER " + A.pct(v.er) + '</div><div class="vs"><span>👁 ' + fmt(v.views) + "</span><span>♥ " + fmt(v.likes) + "</span><span>💬 " + fmt(v.comments) + "</span><span>↗ " + fmt(v.shares) + '</span></div><div class="algo"><span>' + t("algo_score") + '</span><div class="bar2"><i data-w="' + v.score + '"></i></div><b>' + v.score + "</b></div></div></article>";
 }
-function netCard(c, n, idx, preview) {
+function videoGrid(list, showNet) { return '<div class="vgrid">' + list.map(function (v, i) { return vcard(v, i, showNet); }).join("") + "</div>"; }
+function netSection(c, n, idx, preview) {
   var lab = A.NETS[n.p].label, ok = n.level === "verified";
-  var head = '<div class="top">' + A.logo(n.p, 42) + '<div class="sp"><b>' + lab + '</b><div class="xs mu ell">' + esc(n.handle) + " · " + (ok ? t("connected_on", { x: A.date(n.at, "medium") }) : t("declared_on", { x: A.date(n.at, "medium") })) + '</div></div><span class="badge ' + (ok ? "ok" : "wa") + '">' + (ok ? ic("badge") + t("verified") : t("declared")) + "</span></div>";
-  if (!ok) return '<div class="card netcard">' + head + '<div class="stat2"><div><small>' + t("followers") + "</small><b>" + fmt(n.F) + '</b></div><div><small>' + t("engagement") + "</small><b>—</b></div></div>" + '<p class="sm mu" style="margin:14px 0">' + t("declared_msg") + "</p>" + (preview ? "" : '<button class="btn p sm2" data-act="upgradeNet" data-i="' + idx + '">' + t("connect") + "</button>") + "</div>";
-  return '<div class="card netcard">' + head + '<div class="stat2"><div><small>' + t("followers") + "</small><b>" + fmt(n.F) + "</b><em>" + (n.delta >= 0 ? "+" : "") + (n.delta * 100).toFixed(1) + '%</em></div><div><small>' + t("engagement") + " · " + (n.basis === "views" ? t("er_views") : t("er_fol")) + "</small><b>" + A.pct(n.er) + '</b></div><div><small>' + t("views_med") + "</small><b>" + fmt(n.views) + '</b></div><div><small>' + t("inter_med") + "</small><b>" + fmt(n.inter) + "</b></div></div>" +
-    '<div class="xs mu" style="margin:12px 0 2px">' + t("last30") + "</div>" + A.spark(n.growth) +
-    '<div class="row" style="margin:6px 0 14px"><span class="xs mu">' + t("net_index") + '</span><div class="bar2 sp"><i data-w="' + Math.round(n.index) + '"></i></div><b class="sm">' + Math.round(n.index) + "</b></div>" +
-    '<h4 class="sm b" style="margin-bottom:4px">' + t("top5") + "</h4>" + videoList(n, 5) + "</div>";
+  var head = '<div class="row wrap nhead">' + A.logo(n.p, 48) + '<div class="sp" style="min-width:150px"><h3 style="font-size:1.15rem">' + lab + '</h3><div class="xs mu ell">' + esc(n.handle) + " · " + (ok ? t("connected_on", { x: A.date(n.at, "medium") }) : t("declared_on", { x: A.date(n.at, "medium") })) + '</div></div><span class="badge ' + (ok ? "ok" : "wa") + '">' + (ok ? ic("badge") + t("verified") : t("declared")) + "</span>" + (ok ? '<div class="idx"><small>' + t("net_index") + "</small><b>" + Math.round(n.index) + "</b></div>" : "") + "</div>";
+  if (!ok) return '<section class="card nsec">' + head + '<div class="recap"><div><small>' + t("followers") + "</small><b>" + fmt(n.F) + "</b></div><div><small>" + t("engagement") + "</small><b>—</b></div></div><p class=\"sm mu\" style=\"margin:14px 0\">" + t("declared_msg") + "</p>" + (preview ? "" : '<button class="btn p sm2" data-act="upgradeNet" data-i="' + idx + '">' + t("connect") + "</button>") + "</section>";
+  return '<section class="card nsec">' + head + '<div class="recap"><div><small>' + t("followers") + "</small><b>" + fmt(n.F) + "</b><em>" + (n.delta >= 0 ? "+" : "") + (n.delta * 100).toFixed(1) + "%</em></div><div><small>" + t("engagement") + " · " + (n.basis === "views" ? t("er_views") : t("er_fol")) + "</small><b>" + A.pct(n.er) + "</b></div><div><small>" + t("views_med") + "</small><b>" + fmt(n.views) + "</b></div><div><small>" + t("inter_med") + "</small><b>" + fmt(n.inter) + '</b></div></div><div class="spk"><span class="xs mu">' + t("last30") + "</span>" + A.spark(n.growth) + "</div>" +
+    '<h4 class="vh">' + t("top_algo") + '</h4><p class="xs mu" style="margin:2px 0 12px">' + t("top_algo_hint") + "</p>" + videoGrid(n.videos.slice(0, 5), false) + "</section>";
 }
-A.netCard = netCard; A.videoList = videoList;
+A.netSection = netSection; A.videoGrid = videoGrid;
 A.viewDashboard = function () {
   S.role = "creator"; var me = A.ensureMe(), L = window.L;
   var alerts = me.flags.map(function (f) { var hi = f.type === "high"; return '<div class="alert ' + (hi ? "wa" : "er") + '">' + ic("warn") + "<div><b>" + t(hi ? "alert_high_t" : "alert_low_t") + "</b><br>" + t(hi ? "alert_high" : "alert_low", { r: f.r.toFixed(1), n: A.NETS[f.p].label }) + "</div></div>"; }).join("");
@@ -2645,28 +2719,39 @@ A.viewDashboard = function () {
     '<div class="scorebox"><div class="xs mu b" style="text-transform:uppercase;letter-spacing:.06em">' + t("creator_score") + '</div><div class="score-big"><span data-count="' + me.g + '">' + me.g + '</span><span class="mu" style="font-size:1rem;font-weight:600">' + t("of1000") + "</span></div>" + barRow(t("perf"), me.perf) + barRow(t("reach"), me.reach) + barRow(t("quality"), me.quality) + barRow(t("regular"), me.regular) + "</div></div>" +
     '<p class="xs mu" style="margin-top:6px">' + t("score_note") + "</p></div>" +
     '<div class="grid g4">' + kpi(t("tot_fol"), fmt(me.F)) + kpi(t("avg_er"), A.pct(me.er)) + kpi(t("med_views"), fmt(me.views)) + kpi(t("best_vid"), best ? fmt(best.views) + " " + t("views") : "—") + "</div>" +
-    '<div><h2 style="font-size:1.2rem;font-weight:800">' + t("my_networks") + '</h2><p class="mu sm" style="margin-bottom:14px">' + t("my_networks_sub") + '</p><div class="grid gauto">' + me.nets.map(function (n, i) { return netCard(me, n, i); }).join("") + "</div></div>" +
+    '<div><h2 style="font-size:1.2rem;font-weight:800">' + t("my_networks") + '</h2><p class="mu sm" style="margin-bottom:14px">' + t("my_networks_sub") + '</p><div class="grid" style="gap:16px">' + me.nets.map(function (n, i) { return netSection(me, n, i); }).join("") + "</div></div>" +
     '<div class="grid g2"><div class="card cities"><h3 style="margin-bottom:8px">' + t("audience") + "</h3>" + me.audience.map(function (a) { return "<p><span>" + esc(a.city) + '</span><span class="bar2"><i data-w="' + a.pct * 1.6 + '"></i></span><b>' + a.pct + "%</b></p>"; }).join("") + '</div><div class="card"><h3 style="margin-bottom:12px">' + t("add_network") + '</h3><div class="row wrap">' +
     (linkable.length ? linkable.map(function (p) { return '<button class="btn" data-act="linkNet" data-p="' + p + '">' + A.logo(p, 22) + (S.busy[p] ? '<span class="spin"></span>' : A.NETS[p].label) + "</button>"; }).join("") : '<p class="mu sm">' + t("no_other") + "</p>") + "</div></div></div></div>";
   setApp(shell({ nav: creatorNav("dash"), foot: creatorFoot(me), body: body }));
 };
 
-/* ---------- profil côté marques (modale) ---------- */
-A.openProfile = function (c, preview) {
-  A.modalState = { c: c, i: 0, preview: preview }; A.renderProfile();
-};
-A.renderProfile = function () {
-  var st = A.modalState; if (!st) return; var c = st.c, n = c.nets[st.i] || c.nets[0], L = window.L;
-  var tabs = c.nets.map(function (x, i) { return '<button class="chip' + (i === st.i ? " on" : "") + '" data-act="profTab" data-i="' + i + '">' + A.NETS[x.p].label + (x.level === "declared" ? " ·" + t("declared") : "") + "</button>"; }).join("");
+/* ---------- page publique (style Linktree + données Linkaro) ---------- */
+function pubActions(c) {
+  if (c.mine || c.id === "me") return "";
   var fav = S.fav[c.id];
-  var html = '<div class="row wrap" style="gap:16px;align-items:center">' + A.avatar(c.av, 76) + '<div class="sp" style="min-width:200px"><h2 style="font-size:1.35rem;font-weight:800">' + esc(c.name) + '</h2><div class="mu sm">@' + esc(c.handle) + " · " + esc(c.city) + ", " + A.COUNTRIES[c.cc][L === "en" ? 1 : 0] + '</div><div class="row wrap" style="margin-top:8px">' + A.tierBadge(c.g) + '<span class="badge vi">' + t("niche_" + c.niche) + "</span>" + (c.flags.length ? '<span class="badge er">' + ic("warn") + t("flag_check") + "</span>" : "") + '</div></div><div style="text-align:right"><div class="score-big">' + c.g + '<span class="mu" style="font-size:.9rem">' + t("of1000") + '</span></div><div class="xs mu">' + t("creator_score") + "</div></div></div>" +
-    '<div class="grid g2" style="margin:18px 0"><div class="card"><h3 class="sm" style="margin-bottom:6px">' + t("breakdown") + "</h3>" + barRow(t("perf"), c.perf) + barRow(t("reach"), c.reach) + barRow(t("quality"), c.quality) + barRow(t("regular"), c.regular) + '</div><div class="grid"><div class="card cities"><h3 class="sm">' + t("audience") + "</h3>" + c.audience.map(function (a) { return "<p><span>" + esc(a.city) + '</span><span class="bar2"><i data-w="' + a.pct * 1.6 + '"></i></span><b>' + a.pct + "%</b></p>"; }).join("") + '</div><div class="card"><div class="xs mu b">' + t("price_est") + '</div><div style="font-size:1.35rem;font-weight:800">' + A.priceStr(c) + ' <span class="sm mu">' + t("per_video") + '</span></div><div class="xs mu">' + t("price_note") + "</div></div></div></div>" +
-    '<div class="row wrap" style="margin-bottom:12px">' + tabs + "</div>" + A.netCard(c, n, st.i, true).replace('class="card netcard"', 'class="card netcard" style="margin-bottom:6px"') +
-    (st.preview ? "" : '<div class="row wrap" style="margin-top:16px;justify-content:flex-end"><button class="btn" data-act="fav" data-id="' + c.id + '">' + ic("heart", fav ? "f" : "") + (fav ? t("fav_rm") : t("fav_add")) + '</button><button class="btn" data-act="invite" data-id="' + c.id + '">' + t("invite") + '</button><button class="btn p" data-act="contact" data-id="' + c.id + '">' + t("contact") + "</button></div>");
-  var m = document.getElementById("modal");
-  if (!m) A.modal(html, "wide"); else { m.querySelector(".mbox").innerHTML = '<button class="btn ic mclose" data-act="closeModal" aria-label="' + t("close") + '">' + ic("x") + "</button>" + html; }
-  A.animate(document.getElementById("modal"));
+  return '<div class="row wrap" style="justify-content:center;margin-top:16px"><button class="btn" data-act="fav" data-id="' + c.id + '">' + ic("heart", fav ? "f" : "") + (fav ? t("fav_rm") : t("fav_add")) + '</button><button class="btn" data-act="invite" data-id="' + c.id + '">' + t("invite") + '</button><button class="btn p" data-act="contact" data-id="' + c.id + '">' + t("contact") + "</button></div>";
+}
+A.pubActions = pubActions;
+function pubContent(c) {
+  var tab = S.pubTab, list = [];
+  c.nets.forEach(function (n) { if (n.level === "verified" && (tab === "all" || tab === n.p)) n.videos.forEach(function (v) { list.push(v); }); });
+  list.sort(function (a, b) { return b.score - a.score; });
+  return list.length ? videoGrid(list, tab === "all") : '<div class="card dash" style="text-align:center"><p class="mu sm">' + t("declared_msg") + "</p></div>";
+}
+A.pubContent = pubContent;
+A.viewPublic = function (id) {
+  var c = A.findCreator(id === "me" ? "me" : id); if (!c) { if (id === "me") c = A.ensureMe(); else return go("#/"); }
+  if (S.pubFor !== c.id) { S.pubTab = "all"; S.pubFor = c.id; }
+  var L = window.L === "en" ? 1 : 0;
+  var tabs = '<button class="chip' + (S.pubTab === "all" ? " on" : "") + '" data-act="pubTab" data-k="all">' + t("tab_all") + "</button>" + c.nets.map(function (n) { return '<button class="chip' + (S.pubTab === n.p ? " on" : "") + '" data-act="pubTab" data-k="' + n.p + '">' + A.logo(n.p, 18) + A.NETS[n.p].label + "</button>"; }).join("");
+  var links = c.nets.map(function (n) { return '<button class="linkbtn" data-act="pubTab" data-k="' + n.p + '">' + A.logo(n.p, 38) + '<span class="sp"><b>' + A.NETS[n.p].label + '</b><span class="xs mu" style="display:block">' + esc(n.handle) + '</span></span><span class="lf"><b>' + fmt(n.F) + '</b><span class="xs mu"> ' + t("fol") + "</span></span>" + (n.level === "verified" ? '<span class="badge ok">' + ic("badge") + "</span>" : "") + "</button>"; }).join("");
+  var stat = function (l, v) { return "<div><b>" + v + "</b><small>" + l + "</small></div>"; };
+  var html = '<div class="pubwrap"><div class="pubbar"><button class="btn sm2" data-act="back">← ' + t("back") + '</button><div class="sp"></div>' + ctrls() + '</div><div class="pub"><div class="pubhero"><div class="pcover"></div>' + A.avatar(c.av, 108) + '<h1>' + esc(c.name) + '</h1><div class="mu sm">@' + esc(c.handle) + " · " + esc(c.city) + ", " + A.COUNTRIES[c.cc][L] + '</div><p class="bio">' + t("bio", { n: t("niche_" + c.niche), c: esc(c.city) }) + '</p><div class="row wrap" style="justify-content:center">' + A.tierBadge(c.g) + '<span class="badge vi">' + t("niche_" + c.niche) + "</span>" + (c.allVerified ? '<span class="badge ok">' + ic("badge") + t("all_verified") + "</span>" : "") + (c.flags.length ? '<span class="badge er">' + ic("warn") + t("flag_check") + "</span>" : "") + "</div>" + pubActions(c).replace('<div class="row', '<div id="pubact" class="row') + '</div>' +
+    '<div class="pstats card">' + stat(t("tot_fol"), fmt(c.F)) + stat(t("avg_er"), A.pct(c.er)) + stat(t("med_views"), fmt(c.views)) + stat(t("creator_score"), c.g + '<span class="xs mu">' + t("of1000") + "</span>") + '</div><div class="plinks">' + links + '</div><div class="grid g2" style="margin:16px 0"><div class="card"><h3 class="sm" style="margin-bottom:6px">' + t("pub_data") + "</h3>" + A.barRow(t("perf"), c.perf) + A.barRow(t("reach"), c.reach) + A.barRow(t("quality"), c.quality) + A.barRow(t("regular"), c.regular) + '</div><div class="grid"><div class="card cities"><h3 class="sm">' + t("audience") + "</h3>" + c.audience.map(function (a) { return "<p><span>" + esc(a.city) + '</span><span class="bar2"><i data-w="' + a.pct * 1.6 + '"></i></span><b>' + a.pct + "%</b></p>"; }).join("") + '</div><div class="card"><div class="xs mu b">' + t("price_est") + '</div><div style="font-size:1.3rem;font-weight:800">' + A.priceStr(c) + ' <span class="sm mu">' + t("per_video") + "</span></div></div></div></div>" +
+    '<h2 style="font-size:1.2rem;font-weight:800">' + t("pub_content") + '</h2><p class="xs mu" style="margin:2px 0 12px">' + t("top_algo_hint") + '</p><div class="row wrap tabs" style="margin-bottom:14px">' + tabs + '</div><div id="pubcontent">' + pubContent(c) + '</div><p class="demo-note">' + t("demo_note") + "</p></div></div>";
+  S.pubId = c.id; setApp(html);
 };
+A.refreshPublic = function () { var c = A.findCreator(S.pubId) || S.me; var el = document.getElementById("pubcontent"); if (!el) return; el.innerHTML = pubContent(c); document.querySelectorAll(".tabs .chip").forEach(function (b, i) { var k = i === 0 ? "all" : c.nets[i - 1].p; b.classList.toggle("on", S.pubTab === k); }); A.animate(el); };
 
 /* ---------- espace entreprise ---------- */
 function brandNav() { return [{ items: [{ title: t("nav_discover"), icon: "search", h: "#/entreprise", on: true }, { title: t("nav_campaigns"), icon: "megaphone", soon: 1 }, { title: t("nav_creators"), icon: "users", soon: 1 }, { title: t("nav_messages"), icon: "msg", soon: 1 }, { title: t("nav_analytics"), icon: "chart", soon: 1 }] }]; }
@@ -2674,7 +2759,7 @@ var BUDGET = function (pos) { return pos >= 100 ? Infinity : Math.round(20000 * 
 var GW = { aware: [0.15, 0.5, 0.15, 0.2], eng: [0.45, 0.1, 0.35, 0.1], conv: [0.35, 0.2, 0.35, 0.1] };
 function matchOf(c, F) { var w = GW[F.goal]; var m = w[0] * c.perf + w[1] * c.reach + w[2] * c.quality + w[3] * c.regular; if (c.flags.length) m -= 8; var b = BUDGET(F.bpos); if (b !== Infinity && c.price[1] > b) m *= 0.93; return Math.round(clamp(m, 1, 99)); }
 var clamp = A.clamp;
-function candidates() { var l = A.pool().filter(function (c) { return c.status === "active" && c.done; }); if (S.me && S.me.done) l = [S.me].concat(l); return l; }
+function candidates() { var l = A.pool().filter(function (c) { return c.status === "active" && c.done && !(S.me && S.me.done && c.name === S.me.name); }); if (S.me && S.me.done) l = [S.me].concat(l); return l; }
 function filtered(F, ignoreBudget) {
   var q = F.q.trim().toLowerCase(), b = BUDGET(F.bpos), szOn = Object.keys(F.sizes).filter(function (k) { return F.sizes[k]; });
   return candidates().filter(function (c) {
@@ -2724,8 +2809,8 @@ A.viewBrand = function () {
     '<label class="lb"><span class="row">' + t("f_minER") + '<span class="sp"></span><b id="erl">' + F.minER + "%</b></span>" + '<input type="range" min="0" max="12" step="0.5" value="' + F.minER + '" data-f="minER"></label>' +
     '<label class="lb"><span class="row">' + t("f_minScore") + '<span class="sp"></span><b id="scl">' + F.minScore + "</b></span>" + '<input type="range" min="0" max="90" step="5" value="' + F.minScore + '" data-f="minScore"></label>' +
     '<label class="row sm" style="cursor:pointer"><input type="checkbox" data-f="verif"' + (F.verif ? " checked" : "") + "> " + t("f_verif") + '</label><label class="row sm" style="cursor:pointer"><input type="checkbox" data-f="favs"' + (F.favs ? " checked" : "") + "> " + t("f_favs") + "</label></div>";
-  var body = '<div class="pgh"><h1>' + t("brand_title") + "</h1><p>" + t("brand_sub") + '</p></div><div class="searchbar" style="margin-bottom:16px">' + ic("search") + '<input class="in" data-f="q" value="' + esc(F.q) + '" placeholder="' + t("search_ph") + '"></div><div id="kpis" class="grid g3" style="margin-bottom:16px"></div>' +
-    '<div class="sgrid"><div>' + panel + '</div><div><div class="row" style="margin-bottom:12px;justify-content:flex-end"><label class="row sm mu">' + t("f_sort") + ' <select class="in" style="width:auto" data-f="sort">' + [["match", "s_match"], ["score", "s_score"], ["er", "s_er"], ["fol", "s_fol"], ["price", "s_price"]].map(function (o) { return '<option value="' + o[0] + '"' + (F.sort === o[0] ? " selected" : "") + ">" + t(o[1]) + "</option>"; }).join("") + '</select></label></div><div id="results"></div></div></div>';
+  var body = '<div class="pgh"><h1>' + t("brand_title") + "</h1><p>" + t("brand_sub") + '</p></div><div class="searchbar" style="margin-bottom:12px">' + ic("search") + '<input class="in" data-f="q" value="' + esc(F.q) + '" placeholder="' + t("search_ph") + '"></div><button class="btn fbtn" data-act="ftoggle" style="margin-bottom:14px">' + t("filters") + '</button><div id="kpis" class="grid g3" style="margin-bottom:16px"></div>' +
+    '<div class="sgrid"><div class="fwrap">' + panel + '</div><div><div class="row" style="margin-bottom:12px;justify-content:flex-end"><label class="row sm mu">' + t("f_sort") + ' <select class="in" style="width:auto" data-f="sort">' + [["match", "s_match"], ["score", "s_score"], ["er", "s_er"], ["fol", "s_fol"], ["price", "s_price"]].map(function (o) { return '<option value="' + o[0] + '"' + (F.sort === o[0] ? " selected" : "") + ">" + t(o[1]) + "</option>"; }).join("") + '</select></label></div><div id="results"></div></div></div>';
   setApp(shell({ nav: brandNav(), top: '<span class="badge ok">' + t("role_brand") + "</span>", foot: '<div class="userbtn" style="cursor:default"><span class="nlogo" style="width:32px;height:32px;background:var(--ac2)">N</span><span class="sp ell b sm">Marque Démo</span></div>', body: body }));
   A.renderResults();
 };
@@ -2746,7 +2831,7 @@ S.adm = { q: "", net: "", status: "", page: 0 }; S.period = 30; S.deleted = {}; 
 S.members = [{ n: "Claire Mbassi", e: "claire@linkaro.com", r: "superadmin", mfa: 1 }, { n: "Hervé Tchinda", e: "herve@linkaro.com", r: "ops", mfa: 1 }, { n: "Nadia Fokou", e: "nadia@linkaro.com", r: "support", mfa: 1 }, { n: "Éric Ndongo", e: "eric@linkaro.com", r: "tech", mfa: 0 }];
 S.invites = [{ e: "nouveau.support@linkaro.com", r: "support", exp: new Date(Date.now() + 2 * 864e5) }];
 var roleLabel = function (r) { return t("r_" + r); };
-function admList() { var l = A.pool().filter(function (c) { return !S.deleted[c.id]; }); if (S.me && S.me.done && !S.deleted.me) l = [S.me].concat(l); return l; }
+function admList() { var l = A.pool().filter(function (c) { return !S.deleted[c.id] && !(S.me && S.me.done && c.name === S.me.name); }); if (S.me && S.me.done && !S.deleted.me) l = [S.me].concat(l); return l; }
 function events(c) {
   var e = [{ at: c.joined, k: "ev_created", who: "creator" }];
   if (c.done) { e.push({ at: new Date(c.joined.getTime() + 6e4), k: "ev_adult", who: "creator" }, { at: new Date(c.joined.getTime() + 7e4), k: "ev_terms", who: "creator" }); }
@@ -2769,8 +2854,9 @@ function adminNav(active) {
   return g;
 }
 function adminShell(active, body) {
-  var top = '<span class="badge ok">' + t("role_admin") + '</span> <select class="in" style="width:auto;display:inline-block;margin-left:8px;padding:7px 28px 7px 10px" data-staff aria-label="' + t("staff_role") + '" title="' + t("staff_role") + '">' + Object.keys(PERMS).map(function (r) { return '<option value="' + r + '"' + (r === S.staff ? " selected" : "") + ">" + roleLabel(r) + "</option>"; }).join("") + "</select>";
-  var foot = '<div class="userbtn" style="cursor:default"><span class="nlogo" style="width:32px;height:32px;background:var(--ac2)">CM</span><span class="sp ell"><b class="sm">Claire Mbassi</b><br><span class="xs mu">' + roleLabel(S.staff) + "</span></span></div>" +
+  var staffSel = function (cls) { return '<select class="in ' + cls + '" style="width:auto;padding:7px 28px 7px 10px" data-staff aria-label="' + t("staff_role") + '" title="' + t("staff_role") + '">' + Object.keys(PERMS).map(function (r) { return '<option value="' + r + '"' + (r === S.staff ? " selected" : "") + ">" + roleLabel(r) + "</option>"; }).join("") + "</select>"; };
+  var top = '<span class="badge ok">' + t("role_admin") + "</span> " + staffSel("desk-only");
+  var foot = '<div class="mob-only">' + staffSel("") + '</div><div class="userbtn" style="cursor:default"><span class="nlogo" style="width:32px;height:32px;background:var(--ac2)">CM</span><span class="sp ell"><b class="sm">Claire Mbassi</b><br><span class="xs mu">' + roleLabel(S.staff) + "</span></span></div>" +
     '<button class="nv" data-act="go" data-h="#/">' + ic("logout") + "<span>" + t("sign_out") + "</span></button>";
   A.setApp(A.shell({ nav: adminNav(active), top: top, foot: foot, body: body }));
 }
@@ -2857,6 +2943,7 @@ A.route = function () {
   else if (p === "/reseaux") A.viewNetworks();
   else if (p === "/tableau-de-bord") A.viewDashboard();
   else if (p === "/entreprise") A.viewBrand();
+  else if ((m = p.match(/^\/createur\/(.+)$/))) A.viewPublic(decodeURIComponent(m[1]));
   else if (p === "/admin") A.viewAdmin();
   else if (p === "/admin/indicateurs") A.viewMetrics();
   else if (p === "/admin/createurs") A.viewCreators();
@@ -2894,17 +2981,20 @@ document.addEventListener("click", function (e) {
     case "addLink": var inp = document.getElementById("lk-" + d.p); A.addNetwork(me, d.p, "declared", inp && inp.value.trim() ? inp.value.trim() : null); S.linkMode[d.p] = false; A.viewNetworks(); break;
     case "connectNet": S.busy[d.p] = 1; A.viewNetworks(); setTimeout(function () { S.busy[d.p] = 0; A.addNetwork(me, d.p, "verified"); A.viewNetworks(); }, 900); break;
     case "finishOnboarding": me.done = true; S.linkMode = {}; go("#/tableau-de-bord"); break;
-    case "seeAsBrand": A.openProfile(me, true); break;
+    case "seeAsBrand": go("#/createur/me"); break;
+    case "ftoggle": document.querySelector(".fwrap").classList.toggle("open"); break;
+    case "back": if (history.length > 1) history.back(); else go("#/"); break;
+    case "pubTab": S.pubTab = d.k; if (document.getElementById("pubcontent")) { A.refreshPublic(); if (el.classList.contains("linkbtn")) document.getElementById("pubcontent").scrollIntoView({ behavior: "smooth", block: "start" }); } break;
     case "upgradeNet": var old = me.nets[+d.i]; S.busy[old.p] = 1; A.viewDashboard(); setTimeout(function () { S.busy[old.p] = 0; me.nets.splice(+d.i, 1); A.addNetwork(me, old.p, "verified"); A.toast(t("added_ok")); A.viewDashboard(); }, 900); break;
     case "linkNet": S.busy[d.p] = 1; A.viewDashboard(); setTimeout(function () { S.busy[d.p] = 0; A.addNetwork(me, d.p, "verified"); A.toast(t("added_ok")); A.viewDashboard(); }, 900); break;
     case "size": S.F.sizes[d.k] = !S.F.sizes[d.k]; S.F.limit = 12; A.viewBrand(); break;
     case "reset": S.F = { q: "", niche: "", net: "", city: "", bpos: 100, goal: "eng", sizes: {}, minER: 0, minScore: 0, verif: false, favs: false, sort: "match", limit: 12 }; A.viewBrand(); break;
     case "more": S.F.limit += 12; A.renderResults(); break;
-    case "openCreator": var c = A.findCreator(d.id); if (c) A.openProfile(c, false); break;
-    case "fav": var id2 = d.id; S.fav[id2] = !S.fav[id2]; if (A.modalState) A.renderProfile(); if (document.getElementById("results")) A.renderResults(); break;
+    case "openCreator": go("#/createur/" + d.id); break;
+    case "fav": var id2 = d.id; S.fav[id2] = !S.fav[id2]; var pa = document.getElementById("pubact"); if (pa) pa.outerHTML = A.pubActions(A.findCreator(id2)).replace('<div class="row', '<div id="pubact" class="row'); if (document.getElementById("results")) A.renderResults(); break;
     case "invite": A.toast(t("invite_sent", { x: A.findCreator(d.id).name })); break;
     case "contact": A.toast(t("contact_sent", { x: A.findCreator(d.id).name })); break;
-    case "profTab": A.modalState.i = +d.i; A.renderProfile(); break;
+    
     case "period": S.period = +d.d; A.viewMetrics(); break;
     case "admPage": S.adm.page += +d.d; A.viewCreators(); break;
     case "admReveal": S.revealed = S.revealed === d.id ? null : d.id; A.viewCreator(d.id); break;
@@ -2933,7 +3023,7 @@ document.addEventListener("change", function (e) {
 
 /* ---------- langue / init ---------- */
 var _lang = window.lang;
-window.lang = function (l) { _lang(l); A.fillRoleSelects(); if (!isHome()) { var m = A.modalState; A.route(); if (m) { A.modalState = m; A.renderProfile(); } } };
+window.lang = function (l) { _lang(l); A.fillRoleSelects(); if (!isHome()) A.route(); };
 window.addEventListener("hashchange", A.route);
 A.fillRoleSelects(); A.route(); if (window.icon) window.icon();
 })();
